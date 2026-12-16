@@ -6,6 +6,16 @@ smart_meter:
   b_route:
     id: "YOUR_B_ROUTE_ID"
     password: "YOUR_B_ROUTE_PASSWORD"
+  capabilities:
+    current: true
+    energy_import_kwh: true
+    energy_unit_kwh: true
+    fixed_import: true
+    power_w: true
+    energy_export_kwh: false
+    fixed_export: false
+    lqi: false
+    rssi: false
 
 collection:
   interval_seconds: 30
